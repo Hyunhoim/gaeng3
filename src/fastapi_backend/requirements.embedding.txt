@@ -4,7 +4,7 @@
 # deliberately remains free of local model dependencies.
 torch==2.13.0+cpu
 sentence-transformers==5.7.0
-transformers==5.15.0
+transformers==5.25.0
 huggingface-hub==1.27.0
 einops==0.8.2
 numpy==2.5.2
