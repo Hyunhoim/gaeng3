@@ -6,5 +6,5 @@
 
 # 테스트·온톨로지 검사
 pytest==9.1.1
-cryptography==49.0.0
+cryptography==50.0.0
 rdflib==7.1.4
